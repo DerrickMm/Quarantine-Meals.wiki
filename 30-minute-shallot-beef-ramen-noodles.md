@@ -1,6 +1,5 @@
 > For those nights when you’re craving spicy Asian inspired noodles, but can't make it out to your favorite spot in town.
 
-![Beef Ramen Noodles](https://www.halfbakedharvest.com/wp-content/uploads/2020/03/30-Minute-Caramelized-Shallot-Beef-Ramen-Noodles-1-500x500.jpg)
 
 Before you start:
 
